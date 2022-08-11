@@ -3,7 +3,7 @@
 ## Falling Damage Calculator
 
 <p align="center">
-  <img height="300" src="https://user-images.githubusercontent.com/21176804/184044052-123d1fba-15e1-424b-a02d-e1b86eb197e7.png">
+  <img width="200" src="https://user-images.githubusercontent.com/21176804/184044052-123d1fba-15e1-424b-a02d-e1b86eb197e7.png">
 </p>
 
 I'm using oficial rules described on GURPS Basic Set. Just fill the fields and press Calculate to check the  results, if you want to apply, press Apply to apply the damage.  
@@ -11,7 +11,7 @@ I'm using oficial rules described on GURPS Basic Set. Just fill the fields and p
 ## Hiking Calculator
 
 <p align="center">
-  <img height="300" src="https://user-images.githubusercontent.com/21176804/184045124-be7a9e4e-6974-4e4c-961e-b832233c4b07.png>
+  <img width ="200" src="https://user-images.githubusercontent.com/21176804/184045211-16579250-3b0a-45ab-8259-30a636a4ad9f.png">
 </p>
 
 
